@@ -1,90 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Somali Digital Learning Platform — learn without limits.">
   <title>SDLP | Somali Digital Learning Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="navbar">
-    <a href="#" class="logo">SDLP<span>.</span></a>
-    <nav id="navigation">
-      <a href="#home">Home</a>
-      <a href="#features">Features</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="nav-buttons">
-      <a href="#contact" class="login-btn">Login</a>
-      <a href="#contact" class="register-btn">Get Started</a>
-    </div>
-    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
-  </header>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="brand-mark">S</span><span>SDLP<small>Digital Learning</small></span></a>
+  <button class="menu-toggle" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav id="navigation">
+    <a href="#home">Home</a><a href="#programs">Programs</a><a href="#features">Why SDLP</a><a href="#about">About</a>
+  </nav>
+  <div class="header-actions"><a class="sign-in" href="dashboard.html">Student portal</a><a class="button button-small" href="dashboard.html">Get started <span>↗</span></a></div>
+</header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-content">
-        <span class="tag">LEARN WITHOUT LIMITS</span>
-        <h1>Learn New Skills.<br>Build Your <span>Future.</span></h1>
-        <p>Discover online courses, improve your knowledge, and develop new skills with Somali Digital Learning Platform.</p>
-        <div class="hero-buttons">
-          <a href="#features" class="primary-btn">Explore Learning →</a>
-          <a href="#about" class="secondary-btn">Learn More</a>
-        </div>
-        <div class="statistics">
-          <div><h2>50+</h2><p>Courses planned</p></div>
-          <div><h2>100+</h2><p>Lessons planned</p></div>
-          <div><h2>2</h2><p>Languages</p></div>
-        </div>
-      </div>
-      <div class="hero-image">
-        <div class="learning-card">
-          <div class="book-icon">📚</div>
-          <h3>Start Learning Today</h3>
-          <p>Knowledge is your greatest investment.</p>
-          <div class="progress"><div></div></div>
-          <small>Your learning journey starts here.</small>
-        </div>
-      </div>
-    </section>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="eyebrow-dot"></span> A NEW WAY TO LEARN IN SOMALIA</div>
+    <h1>Knowledge opens<br>every <em>door.</em></h1>
+    <p class="hero-lead">Learn new skills, explore meaningful courses, and build the future you imagine — wherever you are in Somalia.</p>
+    <div class="hero-actions"><a class="button" href="#programs">Explore learning <span>↗</span></a><a class="text-action" href="#about">Discover our platform <span>→</span></a></div>
+    <div class="hero-proof"><div class="proof-avatars"><span>A</span><span>S</span><span>M</span><b>+</b></div><p><strong>Learning without limits</strong><br><small>Made for Somali learners</small></p></div>
+  </div>
+  <div class="hero-visual">
+    <img class="hero-photo" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=85" alt="Students studying together">
+    <div class="floating-note"><span class="note-icon">✦</span><div><strong>Your next chapter starts here</strong><small>Learn at your own pace</small></div></div>
+    <div class="visual-index">01 <span>—</span> LEARN. GROW. ACHIEVE.</div>
+  </div>
+  <div class="hero-bottom"><span>01 / 03</span><span class="bottom-line"></span><span>EDUCATION FOR EVERYONE</span></div>
+</section>
 
-    <section class="features" id="features">
-      <div class="section-heading">
-        <span>WHY CHOOSE SDLP?</span>
-        <h2>Learn Smarter, Not Harder</h2>
-        <p>Everything you need to support your learning in one place.</p>
-      </div>
-      <div class="feature-grid">
-        <article class="feature-card"><div class="feature-icon">🎓</div><h3>Online Courses</h3><p>Explore organized educational courses.</p></article>
-        <article class="feature-card"><div class="feature-icon">📖</div><h3>Learning Materials</h3><p>Study with notes, documents and lessons.</p></article>
-        <article class="feature-card"><div class="feature-icon">📝</div><h3>Online Quizzes</h3><p>Test your knowledge and practice new skills.</p></article>
-        <article class="feature-card"><div class="feature-icon">🌍</div><h3>Two Languages</h3><p>Designed for Somali and English learners.</p></article>
-      </div>
-    </section>
+<section class="intro-strip">
+  <p>AN OPEN DOOR TO OPPORTUNITY</p><h2>Big ambitions deserve<br><span>great learning.</span></h2>
+  <div class="intro-description">SDLP brings learning resources together in one welcoming digital space, helping students take the next step with confidence.</div>
+</section>
 
-    <section class="about-section" id="about">
-      <div>
-        <span class="tag">ABOUT OUR PLATFORM</span>
-        <h2>Education For Every Student in Somalia</h2>
-        <p>SDLP is a proposed digital learning platform designed to help students access organized educational resources in one convenient place.</p>
-        <a href="#features" class="primary-btn">Discover Features</a>
-      </div>
-      <div class="about-box"><div>🌍</div><h3>Learn Anywhere</h3><p>Build knowledge, one lesson at a time.</p></div>
-    </section>
+<section class="programs section-pad" id="programs">
+  <div class="section-top"><div><p class="eyebrow">EXPLORE YOUR POTENTIAL</p><h2>Find your path<br>to <em>what’s next.</em></h2></div><a class="text-action" href="dashboard.html">Visit student portal →</a></div>
+  <div class="program-grid">
+    <article class="program-card"><div class="program-image image-one"><span>01 / TECHNOLOGY</span></div><div class="program-info"><div><h3>Technology & Computing</h3><p>Build practical digital skills for tomorrow.</p></div><span class="round-arrow">↗</span></div></article>
+    <article class="program-card"><div class="program-image image-two"><span>02 / BUSINESS</span></div><div class="program-info"><div><h3>Business & Innovation</h3><p>Turn creative ideas into useful knowledge.</p></div><span class="round-arrow">↗</span></div></article>
+    <article class="program-card"><div class="program-image image-three"><span>03 / LANGUAGES</span></div><div class="program-info"><div><h3>Languages & Communication</h3><p>Communicate clearly and confidently.</p></div><span class="round-arrow">↗</span></div></article>
+  </div>
+</section>
 
-    <section class="cta" id="contact">
-      <h2>Ready to Start Learning?</h2>
-      <p>Explore the Somali Digital Learning Platform.</p>
-      <a href="#home" class="register-btn">Back to top</a>
-    </section>
-  </main>
+<section class="feature-band" id="features">
+  <div class="feature-heading"><p class="eyebrow light">THE SDLP EXPERIENCE</p><h2>Learning designed<br>around <em>you.</em></h2><p>Simple tools and helpful resources that make learning easier to access.</p></div>
+  <div class="feature-list">
+    <article><span>01</span><div><h3>Organized courses</h3><p>Explore learning topics in one clear place.</p></div><b>↗</b></article>
+    <article><span>02</span><div><h3>Study materials</h3><p>Find notes, documents and lesson resources.</p></div><b>↗</b></article>
+    <article><span>03</span><div><h3>Practice quizzes</h3><p>Review what you learn and check your progress.</p></div><b>↗</b></article>
+    <article><span>04</span><div><h3>Somali & English</h3><p>Learn with a platform designed for two languages.</p></div><b>↗</b></article>
+  </div>
+</section>
 
-  <footer>
-    <h2>SDLP<span>.</span></h2>
-    <p>Somali Digital Learning Platform</p>
-    <p>© 2026 SDLP. Frontend prototype.</p>
-  </footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<section class="about section-pad" id="about">
+  <div class="about-image"><img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=85" alt="University students learning"><span>LEARN TODAY. LEAD TOMORROW.</span></div>
+  <div class="about-copy"><p class="eyebrow">ABOUT SDLP</p><h2>Education for every student <em>in Somalia.</em></h2><p>Somali Digital Learning Platform is a frontend learning experience created to make educational resources easier to discover and explore. Our vision is a future where every learner can keep growing.</p><a class="button" href="dashboard.html">Enter student portal <span>↗</span></a></div>
+</section>
+
+<section class="closing-cta"><p class="eyebrow light">YOUR JOURNEY STARTS HERE</p><h2>Make room for<br><em>what you can become.</em></h2><a class="button button-light" href="dashboard.html">Start exploring <span>↗</span></a></section>
+</main>
+<footer><a class="brand footer-brand" href="#home"><span class="brand-mark">S</span><span>SDLP<small>Digital Learning</small></span></a><p>Somali Digital Learning Platform</p><span>© <span id="year"></span> SDLP. Frontend prototype.</span></footer>
+<script src="script.js"></script>
+</body></html>
